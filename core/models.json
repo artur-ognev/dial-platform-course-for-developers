@@ -9,6 +9,13 @@
       "iconUrl": "http://localhost:3001/gpt3",
       "type": "chat"
     },
+    "claude-sonnet-4-6": {
+      "displayName": "Claude Sonnet 4.6",
+      "description": "Claude Sonnet 4.6 model",
+      "endpoint": "http://adapter-dial-bedrock:5000/openai/deployments/claude-sonnet-4-6/chat/completions",
+      "icon_url": "http://localhost:3001/anthropic.svg",
+      "type": "chat"
+    },
     "gpt-image-1-mini": {
       "displayName": "GPT Image 1 Mini",
       "description": "Image generation by GPT Image 1 mini",

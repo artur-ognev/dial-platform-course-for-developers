@@ -68,6 +68,13 @@ services:
       DIAL_USE_FILE_STORAGE: "True"
       GPT_IMAGE_1_DEPLOYMENTS: gpt-image-1.5, gpt-image-1, gpt-image-1-mini
       
+  adapter-dial-bedrock:
+    image: epam/ai-dial-adapter-bedrock:latest
+    platform: linux/amd64
+    environment:
+      DIAL_URL: "http://core:8080"
+      LOG_LEVEL: "DEBUG"
+
   adapter-dial-vertexai:
     image: epam/ai-dial-adapter-vertexai:latest
     platform: linux/amd64
